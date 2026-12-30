@@ -55,11 +55,13 @@ export const diagnoses: Diagnosis[] = [
   {
     slug: "reunion",
     name: "復縁診断",
-    status: "coming-soon",
+    status: "published",
     category: "復縁",
     categoryLead: "過去の関係との向き合い方",
-    description: "復縁したい気持ちや今後の向き合い方を整理する診断予定です。",
+    description: "元恋人との距離感や連絡状況をもとに、今の気持ちとこれからの向き合い方を整理する診断です。",
     href: "/reunion",
+    externalUrl: "https://reunion-diagnosis-site-three.vercel.app/",
+    buttonLabel: "復縁診断サイトを見る",
   },
   {
     slug: "beauty",

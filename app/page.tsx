@@ -34,7 +34,7 @@ export default function Home() {
               診断一覧を見る
             </Link>
             <span className="hero__note">
-              公開済み3件・準備中3件を掲載しています。
+              公開済み{publishedDiagnoses.length}件・準備中{comingSoonDiagnoses.length}件を掲載しています。
             </span>
           </div>
         </div>
